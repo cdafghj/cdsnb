@@ -1,0 +1,11 @@
+{
+  "name": "xiaoyu-playground",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "hostRequirements": { "cpus": 2, "memory": "8gb", "storage": "32gb" },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"]
+    }
+  },
+  "postCreateCommand": "echo '=== 小煜的免费服务器 ===' && uname -a && python3 --version && free -h && df -h ."
+}
